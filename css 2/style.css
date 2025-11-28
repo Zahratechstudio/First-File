@@ -1,0 +1,94 @@
+/* div{
+    width: 50%;
+    height: 500px;
+    background-color: aquamarine; overflow: scroll;
+} */
+/* p{
+width: 50%;
+height: 40%;
+     border-width: 4px;
+    border-style: solid;
+    border-color: blue;
+    border: 6px dashed red;
+    border-bottom:8px solid black ;
+    padding: 20px 50px;
+    margin: auto;
+     box-shadow: 5px 5px 5px rgba(68, 68, 68, 0.6);
+} */
+
+body{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.one{
+    width: 50%;
+    height: 400px;
+    background-color: rgb(115, 115, 225);
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: auto;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+div.two{
+    width: 78%;
+    height: 200px;
+    background-color: rgb(180, 180, 101);
+    border: 3px solid black;
+    margin: auto;
+    margin-top: 85px;
+    padding: 2%;
+box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+.three{
+    border: 3px solid blueviolet;
+    width: 800px;
+    height: 100px;
+    text-align: center;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+.navigate{
+    display:-webkit-inline-box;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+.about{
+    display: none;
+}
+li{
+    margin: 20px;
+}
+.icon{
+    display: -webkit-inline-box; margin-left: 280px;
+}
+nav{
+    background-color: black;
+    display: -webkit-inline-box;
+    width: 100%;
+}
+.navitems{
+    display: -webkit-inline-box;
+    list-style: none;
+}
+.navitems a{
+    text-decoration: none; 
+    color: azure;
+}
+.navicons{
+    display: -webkit-inline-box;
+    color: aliceblue;
+    list-style: none;
+    margin-left: 600px;
+}
+img{
+    width: 300px;
+    height: 300px;
+    border: 5px solid brown;
+    border-radius: 50%;
+}
+.lists{
+   list-style: none;
+}
